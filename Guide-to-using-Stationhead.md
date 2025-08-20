@@ -9,19 +9,19 @@
 * [How to change your username on Stationhead?](#how-to-change-your-username-on-stationhead)
 * [Reference](#reference)
 
-### What is Stationhead?
+## What is Stationhead?
 
 Stationhead is a platform where users can listen to their favourite artists and connect with fellow fans. Each listen counts as a stream (for example, 100 people listening to a song at the same time = 100 streams added to that song). 
 
 Usually, an account who organises and hosts the listening party is called a host and the accounts who join and listen to the parties are referred to as listeners.
 
-### What is a Stationhead Channel?
+## What is a Stationhead Channel?
 
 A channel is a place where listeners can enjoy listening to and streaming a specific artist. For example, Swifties channel only stream Taylor Swift songs, and so on.
 
 Channels stream music 24/7 so that anyone from all over the world at any timezone can connect and stream the music they love with other fans. Multiple hosts can stream at the same time in Channels and listeners can join the listening party of the host they like.
 
-### How to go on air in Stationhead?
+## How to go on air in Stationhead?
 
 This guide will teach you how to start and host your own listening party on Stationhead.
 
@@ -54,7 +54,7 @@ And, that’s it. You are on air!
 
 <img src="https://github.com/bhargss/tw-portfolio-one/blob/main/Stationhead%20technical%20documentation/Stationhead%20listening%20party%20screen.png" width="45%" height="30%" style="object-fit:cover"/>
 
-### How to connect your music streaming platform with Stationhead?
+## How to connect your music streaming platform with Stationhead?
 
 This guide will teach you how to connect your Spotify or Apple Music with your Stationhead. 
 
@@ -70,7 +70,7 @@ You must have an account on Stationhead, Apple Music, and a premium account on S
 
 And that’s it. Your music streaming service will be connected with your Stationhead account. Happy listening!
 
-### How to join listening parties on Stationhead?
+## How to join listening parties on Stationhead?
 
 This guide will teach you how to join listening parties on Stationhead. To search and join listening parties on Stationhead, please use your smartphone.
 
@@ -85,7 +85,7 @@ You must have an account on Stationhead and connected your Apple Music or Spotif
 
 4. Once you have joined the party, you should start hearing the music being played on the stream as well as a message in the chat that you have joined
 
-### How to change your username on Stationhead?
+## How to change your username on Stationhead?
 
 This guide will teach you how to change your username on Stationhead, on any device.
 
@@ -106,6 +106,6 @@ To change your Stationhead username, you need not be logged in, but you must hav
 
 You can only change your username once every 30 days.
 
-### Reference
+## Reference
 
 For further reference, visit Stationhead’s [official website](https://www.stationhead.com/faqs).
