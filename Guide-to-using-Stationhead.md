@@ -43,7 +43,8 @@ To begin, you must have an account in Stationhead.
 5. Pick out music. If you do not have your music streaming platform connected already, you will be prompted to do so at this stage. 
 <!-- Add edited pic here -->
 
-After connecting it, choose a playlist or songs you want to play on the show by clicking on the ‘+’ icon next to it. After picking music, click on ‘Next’
+After connecting it, choose a playlist or songs you want to play on the show by clicking on the ‘+’ icon next to it. After picking music, click on ‘Next’.
+
 <img src="https://github.com/bhargss/tw-portfolio-one/blob/main/Stationhead%20technical%20documentation/Stationhead%20adding%20a%20playlist.png" width="45%" height="30%" style="object-fit:cover"/>
 <img src="https://github.com/bhargss/tw-portfolio-one/blob/main/Stationhead%20technical%20documentation/Stationhead%20adding%20all%20the%20songs.png" width="45%" height="30%" style="object-fit:cover"/>
 
